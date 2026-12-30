@@ -15,3 +15,6 @@ __pycache__/
 /charts/
 /experiments/results/
 /project.zip
+
+# tests
+.tests/
