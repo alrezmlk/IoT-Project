@@ -1,0 +1,4 @@
+weights/
+data/
+.venv/
+*.tar.gz

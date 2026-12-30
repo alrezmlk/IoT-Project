@@ -1,0 +1,6 @@
+Pillow
+numpy==1.26.4
+ml-dtypes==0.5.3
+tensorflow-cpu==2.20.0
+ai-edge-litert==2.5.0
+onnxruntime==1.32.0

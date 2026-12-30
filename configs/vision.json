@@ -1,0 +1,47 @@
+{
+  "profile_mode": "benchmark",
+  "seed": 42,
+  "vehicles": 3,
+  "local_speed": 1.0,
+  "edge_speed": 1.0,
+  "soft_policy": "random",
+  "soft_edge_probability": 0.5,
+  "duration_ms": 10000,
+  "hard_rate_per_second": 10.0,
+  "soft_rate_per_second": 20.0,
+  "hard_task": {
+    "relative_deadline_ms": 30.0,
+    "local_time_ms": 8.0,
+    "edge_time_ms": 5.0
+  },
+  "soft_task": {
+    "relative_deadline_ms": 20.0,
+    "local_time_ms": 6.0,
+    "edge_time_ms": 4.0
+  },
+  "workload_multiplier": 1,
+  "environment": {
+    "local": {},
+    "servers": [
+      {},
+      {}
+    ],
+    "local_only": false,
+    "density": 1,
+    "cancellation_cost_ms": 0.5,
+    "hard_priority": 1,
+    "soft_priority": 0,
+    "aging_per_ms": 0.05,
+    "network": {
+      "hard_input_bytes": 100000,
+      "soft_input_bytes": 10000,
+      "output_bytes": 1000,
+      "uplink_mbps": 100,
+      "downlink_mbps": 100,
+      "rtt_ms": 4,
+      "retry_timeout_ms": 5,
+      "loss_probability": 0.05,
+      "max_retries": 3
+    }
+  }
+}

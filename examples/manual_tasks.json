@@ -1,0 +1,22 @@
+[
+  {
+    "task_id": "S1", "vehicle_id": 0, "kind": "soft",
+    "arrival_ms": 0, "relative_deadline_ms": 3,
+    "local_time_ms": 4, "edge_time_ms": 2, "soft_destination": "local"
+  },
+  {
+    "task_id": "H1", "vehicle_id": 0, "kind": "hard",
+    "arrival_ms": 1, "relative_deadline_ms": 9,
+    "local_time_ms": 3, "edge_time_ms": 2
+  },
+  {
+    "task_id": "S2", "vehicle_id": 0, "kind": "soft",
+    "arrival_ms": 2, "relative_deadline_ms": 8,
+    "local_time_ms": 4, "edge_time_ms": 3, "soft_destination": "edge"
+  },
+  {
+    "task_id": "S3", "vehicle_id": 0, "kind": "soft",
+    "arrival_ms": 3, "relative_deadline_ms": 10,
+    "local_time_ms": 2, "edge_time_ms": 1, "soft_destination": "local"
+  }
+]
